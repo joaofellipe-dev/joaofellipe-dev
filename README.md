@@ -12,14 +12,18 @@
 
 ## About me
 
-I'm a Java Backend Development Intern at **Élin Duxus** and a Systems Analysis and Development student at **FATEC São Paulo**, Brazil.
+I'm a Java Backend Developer currently completing an internship at
+**Élin Duxus** and pursuing a degree in Systems Analysis and
+Development at **FATEC São Paulo**, Brazil.
 
-My main interests are backend development, software architecture, data integration and building reliable, maintainable applications.
+My main interests are backend development, software architecture,
+data integration and building reliable, maintainable applications.
 
-In my professional experience, I work with Java-based systems, automated testing, database operations, debugging and version control.
+In my professional experience, I work with Java-based systems,
+automated testing, database operations, debugging and version control.
 
-I'm constantly improving my technical skills and exploring software engineering best practices.
-
+I'm continuously improving my technical skills and exploring
+software engineering best practices.
 ## Technical Skills
 
 ### Backend Development
