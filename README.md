@@ -24,6 +24,15 @@ automated testing, database operations, debugging and version control.
 
 I'm continuously improving my technical skills and exploring
 software engineering best practices.
+
+## Featured Projects
+
+### [Toolbox Java](https://github.com/joaofellipe-dev/Toolbox-Java)
+
+REST API that converts images to PDF and generates QR codes, with processing results recorded in PostgreSQL.
+
+**Stack:** Java · Spring Boot · PostgreSQL · Docker
+
 ## Technical Skills
 
 ### Backend Development
@@ -63,20 +72,8 @@ JUnit · Mockito · Unit Testing · Integration Testing
 
 ## Currently Exploring
 
-- Java Core and advanced language features
-- Data structures and algorithms
-- Software architecture and design patterns
-- Automated testing and code quality
-- Data integration and processing
-- Cloud computing, observability and CI/CD
-
-## Featured Projects
-
-### [Toolbox Java](https://github.com/joaofellipe-dev/Toolbox-Java)
-
-A backend application focused on file processing and utility operations, built with Java and Spring Boot.
-
-**Stack:** Java · Spring Boot · PostgreSQL · Docker
+- Java Core and automated testing
+- Data integration, observability and CI/CD
 
 ---
 
